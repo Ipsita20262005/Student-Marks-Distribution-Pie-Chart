@@ -1,0 +1,28 @@
+========== STUDENT REPORT ==========
+
+Alice       95 Grade : A
+Bob         87 Grade : B
+Charlie     72 Grade : C
+David       68 Grade : D
+Emma        91 Grade : A
+Frank       54 Grade : F
+Grace       83 Grade : B
+Henry       76 Grade : C
+Isabella    65 Grade : D
+Jack        59 Grade : F
+Kevin       98 Grade : A
+Lily        88 Grade : B
+Mason       74 Grade : C
+Nora        92 Grade : A
+Oliver      81 Grade : B
+Peter       67 Grade : D
+Queen       45 Grade : F
+Ryan        77 Grade : C
+Sophia      93 Grade : A
+Tom         62 Grade : D
+
+========== STATISTICS ==========
+Highest Marks : 98
+Lowest Marks  : 45
+Average Marks : 76.35
+Median Marks  : 76.5
